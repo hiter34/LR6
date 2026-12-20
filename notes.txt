@@ -1,2 +1,3 @@
 Some boring info here, because it's notes, duh!
 Y'all never know what I might write in here, so don't be surprised if you see some random stuff.
+Never study C++, it's a waste of time.
