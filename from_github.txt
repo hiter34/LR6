@@ -1,0 +1,1 @@
+This file comes directly from GitHub website... Let’s take a look at how commits and other cool Git features work!
