@@ -56,3 +56,64 @@
 Создана отдельная ветка `report` для размещения скриншотов и отчёта в `README.md`.
 
 ![Создание ветки report](screenshots/26_creating_branch.png)
+
+---
+
+## Лог выполненных команд (без результатов)
+
+```text
+git clone https://github.com/hiter34/LR6.git .
+git config user.name "4514 Рогозин К.Д."
+git config user.email "68299210+hiter34@users.noreply.github.com"
+git branch -a
+git pull
+git checkout branch1
+git log master
+git log branch1
+git log --oneline --graph --decorate --all
+git checkout master
+git show
+git merge branch1
+type mergefile.txt
+git status
+git log --oneline --graph -n 5
+git commit -m "Merge branch1 into master and resolve conflict in mergefile.txt"
+git branch -d branch1
+git add notes.txt
+git commit -m "Add first line to notes.txt"
+git commit -m "Add second line to notes.txt"
+git commit -m "Add temporary line to revert in notes.txt"
+git revert --no-edit HEAD
+git checkout -b report
+git log --all --date=short --pretty=format:"%h %ad %an %s"
+git add screenshots
+git commit -m "Add screenshots for report"
+git add README.md
+git commit -m "Add report draft to README.md"
+git commit -m "Add command log and formatted git history to README.md"
+git push origin master
+git push -u origin report
+```
+
+---
+
+## История операций (сокращённый хэш, дата, автор, комментарий)
+
+Команда:
+```text
+git log --all --date=short --pretty=format:"%h %ad %an %s"
+```
+
+Результат (до финальных коммитов оформления отчёта):
+```text
+9dfdbc4 2026-12-20 4514 Рогозин К.Д. Revert "Add temporary line to revert in notes.txt"
+1ddba46 2026-12-20 4514 Рогозин К.Д. Add temporary line to revert in notes.txt
+18365f8 2026-12-20 4514 Рогозин К.Д. Add second line to notes.txt
+8cca006 2026-12-20 4514 Рогозин К.Д. Add first line to notes.txt
+a727450 2026-12-20 4514 Рогозин К.Д. Merge branch1 into master and resolve conflict in mergefile.txt
+6b317ed 2026-12-20 Kirill Rogozin Create from_github.txt
+921f53b 2020-11-21 Kurtyanik Обновление информации
+0f9f50d 2020-11-21 Kurtyanik Заполнил файл
+c08a654 2020-11-21 Kurtyanik Файл создан пустым
+3c6e913 2020-11-21 Kurtyanik Initial commit
+```
